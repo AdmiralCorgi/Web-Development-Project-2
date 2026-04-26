@@ -1,2 +1,2 @@
-# Web-Development-Project-2
+# Unleash-your-Senses
 A webpage made for a perfume shop with database
